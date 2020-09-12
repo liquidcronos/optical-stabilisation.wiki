@@ -1,4 +1,6 @@
 Diese Seite beschäftigt sich mit dem Anschluss der einzelnen Steuergeräte, hier wird nicht auf die Verschraubung der Arme oder des unteren Käfigs eingegangen.
+Eine Übersicht über die einzelnen im folgenden besprochenen Bauteile und ihre Position bietet:
+![aufbau](https://github.com/liquidcronos/optical-stabilisation/blob/master/pictures/aufbau.png)
 
 ### Anschluss des ESC an die Motoren
 Die ESC (Electronic Speed Controll) ist in der Mitte des "Flamewheels" (Name des Drohnenkörpers) auf Gummiestüzten geschraubt.
